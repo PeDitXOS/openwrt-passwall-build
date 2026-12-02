@@ -2,14 +2,14 @@
   "version": 2,
   "data": {
     "passwall": {
-      "version": "26.11.23-1",
-      "gitref": "refs/tags/26.11.23-1",
-      "revision": "c3a2c54390d7bbfcce8920e81ca72521b2ad38ed"
+      "version": "26.12.1-1",
+      "gitref": "refs/tags/26.12.1-1",
+      "revision": "7b42a315d8cf94790cc2f6cac0db530f2ad6e453"
     },
     "passwall2": {
-      "version": "26.11.23-1",
-      "gitref": "refs/tags/26.11.23-1",
-      "revision": "7cad798fa236531121d9c0049d9c5852f730876b"
+      "version": "26.12.1-1",
+      "gitref": "refs/tags/26.12.1-1",
+      "revision": "73964c0cc6e7adddfa96a728515c5a7eb936dd0c"
     }
   }
 }
